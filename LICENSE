@@ -1,0 +1,143 @@
+Global Post Proprietary Source-Closed License
+Version 1.0, December 2026
+
+Copyright (c) 2026 swensi17. All rights reserved.
+
+This repository ("Repository") contains the public description of the Telegram bot "Global Post"
+(@Post_FF_bot), its documentation, screenshots, badges, banners, texts and release history
+("Materials"). It does not contain the source code of the bot. The source code, databases,
+configuration, keys, prompts, models, server scripts and all other non-public parts of the
+service ("Service Code") are private, are NOT licensed under this document and remain the
+exclusive property of the copyright holder.
+
+PLEASE READ THIS LICENSE CAREFULLY. BY COPYING, DOWNLOADING, FORKING OR OTHERWISE USING THE
+MATERIALS YOU ACCEPT IT.
+
+1. DEFINITIONS
+
+1.1  "Licensor" means swensi17, the copyright holder of the Materials and the Service.
+1.2  "You" means a natural person or a legal entity exercising rights under this License.
+1.3  "Service" means the Telegram bot @Post_FF_bot operated by the Licensor, including its
+     interface, behaviour, texts, images, databases, algorithms and infrastructure.
+1.4  "Materials" means everything published in this Repository.
+1.5  "Redistribute" means to copy, publish, mirror, translate, sell, sublicense or otherwise
+     make the Materials available to third parties, in whole or in part, in any form.
+
+2. GRANT OF RIGHTS
+
+2.1  Viewing. You may view, read and clone the Repository for personal, non-commercial
+     evaluation of the Service.
+2.2  Quotation. You may quote short excerpts of the Materials (up to 200 words, or one
+     screenshot) in reviews, articles, chats and comparisons, provided you credit
+     "Global Post by swensi17" and link to the Repository.
+2.3  Linking. You may link to the Repository and to the bot @Post_FF_bot freely.
+2.4  Use of the Service. Using the bot in Telegram is governed by the Service documents
+     (user agreement and rules) linked from the bot's "Info" or "About" section, not by this
+     License.
+
+3. RESTRICTIONS
+
+Except as expressly allowed in Section 2 or with the Licensor's prior written permission, You
+may not:
+
+3.1  Redistribute the Materials, in whole or in part, including screenshots, banners, badges,
+     texts, tables and translations;
+3.2  present the Materials, the name "Global Post", its logo or visual style as Your own or as
+     affiliated with, endorsed by or derived from You;
+3.3  create a product, bot, service, repository or website that imitates the look, texts,
+     structure, command set, menu layout or screenshots of the Service in a way that may
+     mislead users about its origin;
+3.4  use the Materials to train, fine-tune or evaluate machine learning models, or to build a
+     dataset, without written permission;
+3.5  remove or alter copyright, attribution or licensing notices;
+3.6  use the Materials for spam, mass messaging, impersonation, phishing, fraud or any unlawful
+     purpose;
+3.7  attempt to obtain the Service Code by any means, including reverse engineering the bot,
+     scraping its responses to reconstruct its logic, probing the server, exploiting
+     vulnerabilities or social engineering.
+
+4. SERVICE CODE AND THIRD-PARTY CONTENT
+
+4.1  No licence to the Service Code is granted, expressly, by implication, by estoppel or
+     otherwise. Publication of this Repository does not constitute disclosure of the Service
+     Code.
+4.2  Names and marks of third parties (Telegram, Free Fire, Garena, Brawl Stars, Supercell,
+     Google, Apple and others) belong to their respective owners. Their use here is purely
+     descriptive. The Service is not affiliated with, sponsored or endorsed by those owners.
+4.3  Screenshots show demonstration or the Licensor's own data. Personal data of third
+     parties is not published in this Repository. If You find such data, report it under
+     SECURITY.md and it will be removed.
+
+5. CONTRIBUTIONS
+
+5.1  Issues, suggestions, translation corrections and other feedback ("Feedback") may be
+     submitted as described in CONTRIBUTING.md.
+5.2  By submitting Feedback You grant the Licensor a perpetual, worldwide, irrevocable,
+     royalty-free, sublicensable licence to use, modify and include it in the Materials and
+     the Service without attribution or compensation, and You confirm that You have the right
+     to grant it.
+5.3  No pull request will be merged into the Service Code, because it is not published.
+
+6. TRADEMARKS AND NAMES
+
+6.1  "Global Post", the bot username @Post_FF_bot and associated logos are identifiers of the Service.
+     No right to use them is granted except for factual references permitted by Section 2.
+
+7. TERMINATION
+
+7.1  This License terminates automatically if You breach any of its terms. Upon termination You
+     must delete all copies of the Materials in Your possession, except quotations lawfully
+     published under Section 2.2.
+7.2  Sections 3, 4, 5, 8, 9 and 10 survive termination.
+
+8. DISCLAIMER OF WARRANTY
+
+THE MATERIALS ARE PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF ACCURACY, COMPLETENESS, MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NON-INFRINGEMENT. Descriptions may lag behind the current behaviour of
+the Service. The Service itself is provided under its own user agreement.
+
+9. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR SHALL NOT BE LIABLE FOR ANY INDIRECT,
+INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOSS OF PROFITS, DATA OR GOODWILL,
+ARISING OUT OF OR IN CONNECTION WITH THE MATERIALS OR THIS LICENSE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGES. Nothing in this License excludes liability that cannot be excluded
+under applicable law.
+
+10. GENERAL
+
+10.1 Governing law. Disputes are governed by the laws of the Licensor's country of residence,
+     without regard to conflict-of-law rules, unless mandatory consumer law of Your country
+     provides otherwise.
+10.2 Severability. If a provision is held unenforceable, the rest remains in force and the
+     provision is replaced by the closest enforceable one.
+10.3 Entire agreement. This License is the entire agreement regarding the Materials and
+     supersedes earlier understandings on the same subject.
+10.4 No waiver. Failure to enforce a right is not a waiver of it.
+10.5 Language. This text is written in English. Translations are provided for convenience; in
+     case of conflict the English text prevails.
+10.6 Contact. Permission requests and questions: https://t.me/swensi17
+
+----------------------------------------------------------------------------------------------
+
+КРАТКО НА РУССКОМ (справочно, юридическую силу имеет английский текст)
+
+Репозиторий содержит только описание бота Global Post: тексты, скриншоты, таблицы, баннеры и историю
+версий. Исходный код бота закрыт и не лицензируется. Можно читать, клонировать для личного
+ознакомления, коротко цитировать (до 200 слов или один скриншот) со ссылкой на автора и свободно
+давать ссылки на репозиторий и бота. Нельзя копировать и распространять материалы, выдавать их за
+свои, делать подражания боту, обучать на них модели и пытаться получить исходный код. Знаки
+сторонних владельцев (Telegram, Free Fire и других) принадлежат им и упоминаются только для
+описания. Материалы предоставляются «как есть», ответственность автора ограничена в пределах,
+разрешённых законом. Вопросы и разрешения: https://t.me/swensi17
+
+QISQACHA O'ZBEK TILIDA (ma'lumot uchun, yuridik kuchga ingliz matni ega)
+
+Repozitoriyda faqat Global Post botining tavsifi bor: matnlar, skrinshotlar, jadvallar, bannerlar va
+versiyalar tarixi. Botning manba kodi yopiq va litsenziyalanmaydi. Shaxsiy tanishuv uchun o'qish va
+klonlash, muallifga havola bilan qisqa iqtibos keltirish (200 so'zgacha yoki bitta skrinshot)
+hamda repozitoriy va botga erkin havola berish mumkin. Materiallarni nusxalash va tarqatish, o'zinikidek
+ko'rsatish, botga taqlid qilish, ular bilan modellarni o'qitish va manba kodini olishga urinish
+mumkin emas. Uchinchi tomon belgilari (Telegram, Free Fire va boshqalar) o'z egalariga tegishli va
+faqat tavsif uchun tilga olinadi. Materiallar "boricha" taqdim etiladi. Savollar: https://t.me/swensi17

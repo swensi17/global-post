@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Проблема в самом боте / Problem with the bot
+    url: https://t.me/swensi17
+    about: Для проблем бота напишите автору или в поддержку бота
+  - name: Уязвимость / Vulnerability
+    url: https://github.com/swensi17/global-post/blob/main/SECURITY.md
+    about: Не открывайте issue, сообщайте приватно
