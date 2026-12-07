@@ -19,6 +19,10 @@ One post template, moderator review, search with filters, favorites, boosts, sel
   <img alt="source" src="badges/source.svg">
 </p>
 
+<p align="center">
+  <img alt="Telegram Bot API" src="badges/telegram-bot-api.svg"> <img alt="Button UI" src="badges/button-ui.svg"> <img alt="10 languages" src="badges/10-languages.svg"> <img alt="RUB conversion" src="badges/rub-conversion.svg"> <img alt="Moderation" src="badges/moderation.svg"> <img alt="Closed source" src="badges/closed-source.svg">
+</p>
+
 <p align="center">[Русский](../README.md) · **English** · [O'zbek](README.uz.md)</p>
 
 ## What it is
@@ -28,9 +32,39 @@ Global Post accepts an ad from a user, formats it with one template, sends it to
 ## Screens
 
 <table>
-<tr><td align="center" valign="top"><img src="shots/menu.jpg" alt="Main menu: create an ad, search, posts, tops" width="260"><br><sub>Main menu: create an ad, search, posts, tops</sub></td><td align="center" valign="top"><img src="shots/info.jpg" alt="Project information and version" width="260"><br><sub>Project information and version</sub></td><td align="center" valign="top"><img src="shots/search.jpg" alt="Search: filters by category, period, price, payment and currency" width="260"><br><sub>Search: filters by category, period, price, payment and currency</sub></td></tr>
-<tr><td align="center" valign="top"><img src="shots/languages.jpg" alt="Interface language picker, ten languages" width="260"><br><sub>Interface language picker, ten languages</sub></td></tr>
+<tr><td align="center" valign="top"><img src="shots/menu.jpg" alt="Main menu: create an ad, search, posts, tops" width="260"><br><sub>Main menu: create an ad, search, posts, tops</sub></td><td align="center" valign="top"><img src="shots/category.jpg" alt="Creating an ad: choose a category" width="260"><br><sub>Creating an ad: choose a category</sub></td><td align="center" valign="top"><img src="shots/games.jpg" alt="Creating an ad: choose a game" width="260"><br><sub>Creating an ad: choose a game</sub></td></tr>
+<tr><td align="center" valign="top"><img src="shots/search.jpg" alt="Search: filters by category, period, price, payment and currency" width="260"><br><sub>Search: filters by category, period, price, payment and currency</sub></td><td align="center" valign="top"><img src="shots/boosts.jpg" alt="Boosts: promoting posts" width="260"><br><sub>Boosts: promoting posts</sub></td><td align="center" valign="top"><img src="shots/settings.jpg" alt="Settings: FAQ, alerts, stats, reviews, boosts, favorites" width="260"><br><sub>Settings: FAQ, alerts, stats, reviews, boosts, favorites</sub></td></tr>
+<tr><td align="center" valign="top"><img src="shots/info.jpg" alt="Project information and version" width="260"><br><sub>Project information and version</sub></td><td align="center" valign="top"><img src="shots/languages.jpg" alt="Interface language picker, ten languages" width="260"><br><sub>Interface language picker, ten languages</sub></td></tr>
 </table>
+
+## Without the bot and with it
+
+| Task | By hand | With Global Post |
+|---|---|---|
+| Formatting | Everyone writes an ad however they like | One template and a post number |
+| Review | None, the ad goes out at once | A moderator checks it before publishing |
+| Search | Scroll through the channel | Filters by category, price, payment, currency |
+| Price | Work out the rate yourself | Automatic conversion to rubles |
+| Promotion | Rewrite and duplicate the post | Boosts and the “Want to be in the top?” section |
+| Deal safety | Agree blindly | A guarantor and reviews in every post |
+
+## Features in detail
+
+|  | Feature | What it does | Why it helps |
+|---|---|---|---|
+| ✍️ | One template | The bot builds the post from your answers: game, access, price, payment, channel, contact, reviews, guarantor | All ads read equally fast |
+| 🧭 | Step-by-step wizard | Category (accounts, NFT), game from a list (Free Fire, PUBG, Standoff 2, Clash Royale, Brawl Stars, FIFA, Roblox, other), then bindings, payment, photos | No need to remember a format, the bot guides you |
+| 🛡 | Moderation | Every post is checked by a person, a moderator approves or rejects | Less junk and fewer violations in the channel |
+| 🔍 | Search with filters | Category, period, type, price, photo, payment, subject, currency, binding, saved filters | The right ad is found in seconds |
+| ⭐ | Favorites and reactions | Favorite ads, likes and reactions | Easy to return to something you liked |
+| 🚀 | Boosts | Post promotion and boost history | The ad gets noticed |
+| 🏆 | Tops | Ranking of active sellers over 7 days | See who is trusted and active |
+| 💬 | Reviews and reputation | A reviews link in every post, seller reviews | Easier to decide on a deal |
+| 🖼 | Photos and albums | Up to 10 images per ad, previews | Show the item clearly |
+| 💱 | Price and currencies | Price in rubles, somoni and other currencies, automatic conversion | Clear for both buyer and seller |
+| 🔔 | Notifications | Alerts about ad status | No need to check by hand |
+| 🌍 | 10 languages | Interface in 10 languages, the choice is saved | The bot is clear to members from different countries |
+| 🤝 | Guarantor | A deal guarantor link in every post | Safer to agree on a deal |
 
 ## How it works
 
@@ -89,6 +123,19 @@ The bot's ad section covers accounts, games and NFTs. Only what is allowed by th
 | Language | Choice of 10 languages |
 | Menu | Additional sections |
 | Info | About, donations, channel, documents, support |
+
+## Technology at a glance
+
+|  | What | In short |
+|---|---|---|
+| 🤖 | Platform | Telegram Bot API |
+| 🧩 | Interface | Buttons and banners in one message, step-by-step wizard |
+| 🌐 | Languages | 10 interface languages |
+| 💱 | Rates | Automatic price conversion to rubles |
+| 🗄 | Data | Ads and settings are stored on the owner's server, daily backups |
+| 🔐 | Source code | Closed |
+
+We do not disclose the internals: this repository only describes the service.
 
 ## Interface languages
 

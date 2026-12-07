@@ -19,6 +19,10 @@ Yagona post shabloni, moderator tekshiruvi, filtrli qidiruv, sevimlilar, bustlar
   <img alt="source" src="badges/source.svg">
 </p>
 
+<p align="center">
+  <img alt="Telegram Bot API" src="badges/telegram-bot-api.svg"> <img alt="Button UI" src="badges/button-ui.svg"> <img alt="10 languages" src="badges/10-languages.svg"> <img alt="RUB conversion" src="badges/rub-conversion.svg"> <img alt="Moderation" src="badges/moderation.svg"> <img alt="Closed source" src="badges/closed-source.svg">
+</p>
+
 <p align="center">[Русский](../README.md) · [English](README.en.md) · **O'zbek**</p>
 
 ## Bu nima
@@ -28,9 +32,39 @@ Global Post foydalanuvchidan e'lon qabul qiladi, uni yagona shablon bo'yicha ras
 ## Bot ekranlari
 
 <table>
-<tr><td align="center" valign="top"><img src="shots/menu.jpg" alt="Asosiy menyu: e'lon yaratish, qidiruv, postlar, toplar" width="260"><br><sub>Asosiy menyu: e'lon yaratish, qidiruv, postlar, toplar</sub></td><td align="center" valign="top"><img src="shots/info.jpg" alt="Loyiha va versiya haqida ma'lumot" width="260"><br><sub>Loyiha va versiya haqida ma'lumot</sub></td><td align="center" valign="top"><img src="shots/search.jpg" alt="Qidiruv: kategoriya, davr, narx, to'lov va valyuta bo'yicha filtrlar" width="260"><br><sub>Qidiruv: kategoriya, davr, narx, to'lov va valyuta bo'yicha filtrlar</sub></td></tr>
-<tr><td align="center" valign="top"><img src="shots/languages.jpg" alt="Interfeys tilini tanlash, o'nta til" width="260"><br><sub>Interfeys tilini tanlash, o'nta til</sub></td></tr>
+<tr><td align="center" valign="top"><img src="shots/menu.jpg" alt="Asosiy menyu: e'lon yaratish, qidiruv, postlar, toplar" width="260"><br><sub>Asosiy menyu: e'lon yaratish, qidiruv, postlar, toplar</sub></td><td align="center" valign="top"><img src="shots/category.jpg" alt="E'lon yaratish: kategoriya tanlash" width="260"><br><sub>E'lon yaratish: kategoriya tanlash</sub></td><td align="center" valign="top"><img src="shots/games.jpg" alt="E'lon yaratish: o'yin tanlash" width="260"><br><sub>E'lon yaratish: o'yin tanlash</sub></td></tr>
+<tr><td align="center" valign="top"><img src="shots/search.jpg" alt="Qidiruv: kategoriya, davr, narx, to'lov va valyuta bo'yicha filtrlar" width="260"><br><sub>Qidiruv: kategoriya, davr, narx, to'lov va valyuta bo'yicha filtrlar</sub></td><td align="center" valign="top"><img src="shots/boosts.jpg" alt="Bustlar: postlarni ilgari surish" width="260"><br><sub>Bustlar: postlarni ilgari surish</sub></td><td align="center" valign="top"><img src="shots/settings.jpg" alt="Sozlamalar: FAQ, signal, statistika, sharhlar, bustlar, sevimlilar" width="260"><br><sub>Sozlamalar: FAQ, signal, statistika, sharhlar, bustlar, sevimlilar</sub></td></tr>
+<tr><td align="center" valign="top"><img src="shots/info.jpg" alt="Loyiha va versiya haqida ma'lumot" width="260"><br><sub>Loyiha va versiya haqida ma'lumot</sub></td><td align="center" valign="top"><img src="shots/languages.jpg" alt="Interfeys tilini tanlash, o'nta til" width="260"><br><sub>Interfeys tilini tanlash, o'nta til</sub></td></tr>
 </table>
+
+## Botsiz va bot bilan
+
+| Vazifa | Qo'lda | Global Post bilan |
+|---|---|---|
+| Rasmiylashtirish | Har kim e'lonni xohlagancha yozadi | Yagona shablon va post raqami |
+| Tekshiruv | Yo'q, e'lon darhol chiqadi | Moderator nashrdan oldin tekshiradi |
+| Qidiruv | Kanalni varaqlash | Kategoriya, narx, to'lov, valyuta bo'yicha filtrlar |
+| Narx | Kursni o'zingiz hisoblaysiz | Rublga avtomatik o'tkazish |
+| Ilgari surish | Postni qayta yozish va takrorlash | Bustlar va «Topga chiqmoqchimisiz?» bo'limi |
+| Bitim xavfsizligi | Ko'r-ko'rona kelishish | Har bir postda kafil va sharhlar |
+
+## Funksiyalar batafsil
+
+|  | Funksiya | Nima qiladi | Nimasi foydali |
+|---|---|---|---|
+| ✍️ | Yagona shablon | Bot postni javoblaringizdan yig'adi: o'yin, kirish, narx, to'lov, kanal, kontakt, sharhlar, kafil | Barcha e'lonlar bir xil tez o'qiladi |
+| 🧭 | Bosqichma-bosqich usta | Kategoriya (akkauntlar, NFT), ro'yxatdan o'yin (Free Fire, PUBG, Standoff 2, Clash Royale, Brawl Stars, FIFA, Roblox, boshqa), keyin bog'lanishlar, to'lov, rasmlar | Formatni eslab qolish shart emas, bot yo'l ko'rsatadi |
+| 🛡 | Moderatsiya | Har bir postni odam tekshiradi, moderator tasdiqlaydi yoki rad etadi | Kanalda keraksiz narsa va buzilishlar kamroq |
+| 🔍 | Filtrli qidiruv | Kategoriya, davr, tur, narx, rasm, to'lov, predmet, valyuta, bog'lanish, saqlangan filtrlar | Kerakli e'lon soniyalarda topiladi |
+| ⭐ | Sevimlilar va reaksiyalar | Sevimli e'lonlar, layklar va reaksiyalar | Yoqqan e'longa qaytish oson |
+| 🚀 | Bustlar | Postni ilgari surish va bustlar tarixi | E'lon ko'zga tashlanadi |
+| 🏆 | Toplar | 7 kunlik faol sotuvchilar reytingi | Kimga ishonilishi va kim faolligi ko'rinadi |
+| 💬 | Sharhlar va reputatsiya | Har bir postda sharhlarga havola, sotuvchi sharhlari | Bitim haqida qaror qabul qilish osonroq |
+| 🖼 | Rasmlar va albomlar | Bitta e'longa 10 tagacha rasm, ko'rib chiqish | Buyumni ko'rgazmali ko'rsatish mumkin |
+| 💱 | Narx va valyutalar | Rubl, somoniy va boshqa valyutalarda narx, avtomatik o'tkazish | Xaridor va sotuvchiga tushunarli |
+| 🔔 | Bildirishnomalar | E'lon holati haqida signallar | Qo'lda tekshirish shart emas |
+| 🌍 | 10 til | Interfeys 10 tilda, tanlov saqlanadi | Bot turli mamlakat a'zolariga tushunarli |
+| 🤝 | Kafil | Har bir postda bitim kafiliga havola | Kelishish xavfsizroq |
 
 ## Qanday ishlaydi
 
@@ -89,6 +123,19 @@ Botning e'lonlar bo'limiga akkauntlar, o'yinlar va NFT kiradi. Faqat loyiha qoid
 | Til | 10 tildan tanlash |
 | Menyu | Qo'shimcha bo'limlar |
 | Info | Loyiha, xayriya, kanal, hujjatlar, yordam |
+
+## Texnologiyalar umumiy ko'rinishda
+
+|  | Nima | Qisqacha |
+|---|---|---|
+| 🤖 | Platforma | Telegram Bot API |
+| 🧩 | Interfeys | Bitta xabarda tugma va bannerlar, bosqichma-bosqich usta |
+| 🌐 | Tillar | 10 ta interfeys tili |
+| 💱 | Kurslar | Narxni rublga avtomatik o'tkazish |
+| 🗄 | Ma'lumotlar | E'lonlar va sozlamalar egasining serverida saqlanadi, kundalik zaxira nusxalar |
+| 🔐 | Manba kodi | Yopiq |
+
+Ichki tuzilishini oshkor qilmaymiz: bu repozitoriyda faqat xizmat tavsifi.
 
 ## Interfeys tillari
 
