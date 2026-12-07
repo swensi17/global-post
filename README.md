@@ -8,8 +8,10 @@
 Единый шаблон поста, проверка модератором, поиск с фильтрами, избранное, бусты, отзывы продавцов и рейтинг активных авторов. Интерфейс на 10 языках, возраст 18+.</p>
 
 <p align="center">
-  <a href="https://t.me/Post_FF_bot"><b>Открыть бота @Post_FF_bot</b></a>
+  <a href="https://t.me/Post_FF_bot"><img alt="Telegram: Бот" src="docs/brand/button-bot-ru.svg" width="20%"></a><a href="https://t.me/amir_posted"><img alt="Telegram: Канал" src="docs/brand/button-channel-ru.svg" width="20%"></a><a href="https://t.me/amirjanjik"><img alt="Telegram: Отзывы" src="docs/brand/button-reviews-ru.svg" width="20%"></a><a href="https://t.me/swensi17"><img alt="Telegram: Автор" src="docs/brand/button-dm-ru.svg" width="20%"></a>
 </p>
+
+<p align="center"><a href="https://t.me/Post_FF_bot"><b>Открыть бота @Post_FF_bot</b></a></p>
 
 <p align="center">
   <img alt="version" src="docs/badges/version.svg">

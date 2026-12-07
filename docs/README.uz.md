@@ -8,8 +8,10 @@
 Yagona post shabloni, moderator tekshiruvi, filtrli qidiruv, sevimlilar, bustlar, sotuvchi sharhlari va faol mualliflar reytingi. Interfeys 10 tilda, yosh 18+.</p>
 
 <p align="center">
-  <a href="https://t.me/Post_FF_bot"><b>Botni ochish @Post_FF_bot</b></a>
+  <a href="https://t.me/Post_FF_bot"><img alt="Telegram: Bot" src="brand/button-bot-uz.svg" width="20%"></a><a href="https://t.me/amir_posted"><img alt="Telegram: Kanal" src="brand/button-channel-uz.svg" width="20%"></a><a href="https://t.me/amirjanjik"><img alt="Telegram: Sharhlar" src="brand/button-reviews-uz.svg" width="20%"></a><a href="https://t.me/swensi17"><img alt="Telegram: Muallif" src="brand/button-dm-uz.svg" width="20%"></a>
 </p>
+
+<p align="center"><a href="https://t.me/Post_FF_bot"><b>Botni ochish @Post_FF_bot</b></a></p>
 
 <p align="center">
   <img alt="version" src="badges/version.svg">

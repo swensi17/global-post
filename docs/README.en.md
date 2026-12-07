@@ -8,8 +8,10 @@
 One post template, moderator review, search with filters, favorites, boosts, seller reviews and a ranking of active authors. 10 interface languages, 18+.</p>
 
 <p align="center">
-  <a href="https://t.me/Post_FF_bot"><b>Open the bot @Post_FF_bot</b></a>
+  <a href="https://t.me/Post_FF_bot"><img alt="Telegram: Bot" src="brand/button-bot-en.svg" width="20%"></a><a href="https://t.me/amir_posted"><img alt="Telegram: Channel" src="brand/button-channel-en.svg" width="20%"></a><a href="https://t.me/amirjanjik"><img alt="Telegram: Reviews" src="brand/button-reviews-en.svg" width="20%"></a><a href="https://t.me/swensi17"><img alt="Telegram: Author" src="brand/button-dm-en.svg" width="20%"></a>
 </p>
+
+<p align="center"><a href="https://t.me/Post_FF_bot"><b>Open the bot @Post_FF_bot</b></a></p>
 
 <p align="center">
   <img alt="version" src="badges/version.svg">
