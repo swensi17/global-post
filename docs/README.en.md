@@ -25,7 +25,7 @@ One post template, moderator review, search with filters, favorites, boosts, sel
   <img alt="Telegram Bot API" src="badges/telegram-bot-api.svg"> <img alt="Button UI" src="badges/button-ui.svg"> <img alt="10 languages" src="badges/10-languages.svg"> <img alt="RUB conversion" src="badges/rub-conversion.svg"> <img alt="Moderation" src="badges/moderation.svg"> <img alt="Closed source" src="badges/closed-source.svg">
 </p>
 
-<p align="center">[Русский](../README.md) · **English** · [O'zbek](README.uz.md)</p>
+<p align="center"><a href="../README.md">Русский</a> · <b>English</b> · <a href="README.uz.md">O'zbek</a></p>
 
 ## What it is
 

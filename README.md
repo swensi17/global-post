@@ -25,7 +25,7 @@
   <img alt="Telegram Bot API" src="docs/badges/telegram-bot-api.svg"> <img alt="Button UI" src="docs/badges/button-ui.svg"> <img alt="10 languages" src="docs/badges/10-languages.svg"> <img alt="RUB conversion" src="docs/badges/rub-conversion.svg"> <img alt="Moderation" src="docs/badges/moderation.svg"> <img alt="Closed source" src="docs/badges/closed-source.svg">
 </p>
 
-<p align="center">**Русский** · [English](docs/README.en.md) · [O'zbek](docs/README.uz.md)</p>
+<p align="center"><b>Русский</b> · <a href="docs/README.en.md">English</a> · <a href="docs/README.uz.md">O'zbek</a></p>
 
 ## Что это
 
